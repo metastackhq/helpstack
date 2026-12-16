@@ -4,6 +4,40 @@ pageClass: update-notes
 
 # Update Notes
 
+## December 14th, 2026
+### Sharing Feature `New`
+- You can now share any of your Nades, Strats or Keywords with anyone by link
+- Click on the Share option in the more options menu on the Lineups, Playbook or Keywords pages, or on the Share button on individual Nade, Strat or Keyword pages. Set Access to “Anyone with the link”, then
+copy the link
+- You can share up to 10 Nades/Strats/Keywords in total in each team or personal space
+- Everything you’ve shared is listed inside the Content section in Settings
+
+### Playbook
+- Renamed the Players filter to Player Count, with clearer option names in the menu too. Menu options are now: Solo, Duo, Trio, 4 Players, 5 Players and None
+- Searching the Playbook now also finds Strats by their map and tag names, the same way Nade search does
+
+### Nades and Strats
+- The Change Map and Change Side warnings now show only when the change would clear fields you’ve filled in, and list only those fields
+
+### Tables
+- Print now has its own button in the page header, and New Table moved into the more options menu
+
+### Reporting Feature `New`
+- The Report option in menus now allows you to directly send reports by picking a reason and adding optional details, instead of sending you to Discord
+
+### Bug Fixes
+- Fixed a bug that could let two teammates edit the same Nade, Strat or Keyword at the same time after a connection drop
+- Fixed a bug where the Required/Optional popover didn’t open on Nades already saved in a Role Description
+- Fixed a bug where the “/” command menu kept showing renamed or deleted Nades and Strats for a few minutes
+- Several additional minor bug fixes
+
+### Other
+- In the Global search, the Metastack icon now marks only Metastack Content Library results
+- Shared links show the item’s title and thumbnail when sent inside chat apps (WhatsApp, Discord, etc.) and on social media (X, Reddit, etc.)
+- On mobile, the bottom navigation bar is now properly hidden while creating or editing Nades and Keywords
+- Multiple minor visual and design improvements
+- Stability improvements
+
 ## November 18th, 2026
 ### Tables `New`
 - Added the Print functionality to Tables. If you’re playing LAN tournaments, this will probably be your new go-to feature on Metastack!
