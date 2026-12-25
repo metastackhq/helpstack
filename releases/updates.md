@@ -2,7 +2,7 @@
 pageClass: update-notes
 ---
 
-# Update Notes
+# What’s New
 
 ## December 14th, 2026
 ### Sharing Feature `New`

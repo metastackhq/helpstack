@@ -68,7 +68,7 @@
   top: 0;
 }
 
-/* Update Notes: give each release date a clear break so days are easy to
+/* What’s New: give each release date a clear break so days are easy to
    tell apart while scrolling. Default vp-doc spacing is 72px above a date
    vs 32px above a section, which reads as almost the same gap.
    The divider sits close under the previous release to close it off, and

@@ -74,10 +74,10 @@ export default defineConfig({
         ]
       },
       {
-        text: 'Changelog',
+        text: 'Releases',
         collapsible: true,
         items: [
-          { text: 'Update Notes', link: '/features/updates' },
+          { text: 'What’s New', link: '/releases/updates' },
         ]
       },
       {
