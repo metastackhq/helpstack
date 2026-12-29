@@ -4,6 +4,34 @@ pageClass: update-notes
 
 # What’s New
 
+## December 29th, 2026
+### Lineups and Playbook
+
+- The Map filter now lets you pick one map at a time, the same way it works on the Roles page. Picking another map replaces the current one
+
+### Tags
+
+- You can now type to find a tag in every Tags dropdown, instead of scrolling through the whole list. It works in the filters on Playbook, Lineups, Roles and Keywords, and when creating or editing Nades, Strats and Keywords
+
+### Tables
+
+- Strats in Tables dropdown menus now show an image next to their name, so they're easier to recognize
+
+### Bug Fixes
+
+- Fixed a bug where the "/" command menu highlight jumped back to the item under your mouse while you were using the arrow keys or typing
+- Fixed a bug where "Continue to Metastack" after verifying your email could open a different account that was signed in on the same browser
+- Fixed a bug where a Nade, Strat or Keyword could stay locked for several minutes when a teammate lost connection before they finished editing it
+
+### Other
+
+- The notifications menu now shows only notifications from the last 30 days
+- On Android, pressing the back button while a modal is open now closes the modal instead of leaving the page
+- Long text typed into dropdown fields no longer runs up against the edge of the field
+- The map menu on the Tables page now keeps its full width when Inactive duty maps are turned off
+- Pages across Metastack load less data in the background and work significantly faster, especially when moving between pages you've just visited
+- Minor visual and design improvements
+
 ## December 14th, 2026
 ### Sharing Feature `New`
 - You can now share any of your Nades, Strats or Keywords with anyone by link
